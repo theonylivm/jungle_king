@@ -12,8 +12,8 @@
 - Local toolchain: Rojo `7.7.1`, matching the pinned `rokit.toml` version.
 - Source validation: `rojo sourcemap default.project.json --output sourcemap.json` completed successfully; the generated sourcemap was inspected and removed.
 - Rename audit: no superseded project identifiers remain in source or documentation files.
+- GitHub CLI authentication and access to the private `theonylivm/jungle_king` repository were verified. Its existing history was merged with the local foundation without a force push.
 
 ## Outstanding requirements
-- GitHub setup and the initial push must be verified in the working tree and remote; see README for the cross-platform workflow.
 - Run the documented Studio smoke test after the next Rojo connection to observe the three JUNGLE KING markers in Output.
 - Milestone 1 remains unstarted and requires explicit approval before gameplay work begins.

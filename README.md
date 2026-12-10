@@ -1,6 +1,6 @@
 # JUNGLE KING
 
-Roblox open-world survival and empire-building project.
+African-inspired open-world survival and empire-building Roblox game by Liam Mkumbwa.
 
 ## Current status
 Milestone 0 development foundation is connected to Roblox Studio through Rojo. Server execution, client execution, and live source synchronization have been validated. The repository contains the Rojo project layout and starter Luau scripts; Milestone 1 gameplay development has not begun.
