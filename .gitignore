@@ -1,0 +1,37 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Roblox / Rojo generated output
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.place
+*.model
+*.lock
+sourcemap.json
+build/
+dist/
+.cache/
+
+# Blender temporary / backup files
+*.blend1
+*.blend@
+.blender/
+
+# Logs and temporary files
+*.log
+.tmp/
+temp/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
