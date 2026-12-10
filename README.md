@@ -1,2 +1,2 @@
 # jungle_king
-A Roblox Experience by Liam
+African-inspired open-world survival and empire-building Roblox game by Liam
