@@ -1,2 +1,2 @@
 # jungle_king
-African-inspired open-world survival and empire-building Roblox game by Liam
+African-inspired open-world survival and empire-building Roblox game by Liam Mkumbwa
